@@ -1,4 +1,4 @@
-# Welcome!
+## Welcome!
 
 The liferay-modules wiki comprises basic installation and setup information for liferay-modules by Inofix.
 
@@ -8,7 +8,7 @@ The liferay-modules wiki comprises basic installation and setup information for 
 
 TODO
 
-### Permission
+### Permissions
 
 By default only site-members may VIEW contacts created in their respective site-scope. 
 
