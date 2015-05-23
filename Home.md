@@ -10,9 +10,9 @@ TODO
 
 ### Permissions
 
-By default only site-members may VIEW contacts created in their respective site-scope. 
+By default site-members may view contacts created in their respective site-scope. 
 
-If you need a more liberal setup, reconfigure the contact-manager's permissions via
+If you need a more liberal policy, reconfigure the contact-manager's permissions via
 
 Admin -> Control Panel -> Users -> Roles
 
